@@ -3,13 +3,13 @@
 This document provides an overview of the available API endpoints in the demo API, including request methods, expected parameters, and example responses.
 
 Table of Contents
-- [Base URL](https://github.com/Partha11/payment_api_demo/wiki/_new#base-url)
-- [Endpoints](https://github.com/Partha11/payment_api_demo/wiki/_new#endpoints)
-    - [GET /](https://github.com/Partha11/payment_api_demo/wiki/_new#get-)
-    - [GET /invoices](https://github.com/Partha11/payment_api_demo/wiki/_new#get-invoices)
-    - [GET /invoices/{id}](https://github.com/Partha11/payment_api_demo/wiki/_new#get-invoicesid)=
-    - [POST /invoices](https://github.com/Partha11/payment_api_demo/wiki/_new#post-invoices)
-    - [POST /payments](https://github.com/Partha11/payment_api_demo/wiki/_new#post-payments)
+- [Base URL](https://github.com/Partha11/payment_api_demo/wiki#base-url)
+- [Endpoints](https://github.com/Partha11/payment_api_demo/wiki/#endpoints)
+    - [GET /](https://github.com/Partha11/payment_api_demo/wiki/#get-)
+    - [GET /invoices](https://github.com/Partha11/payment_api_demo/wiki/#get-invoices)
+    - [GET /invoices/{id}](https://github.com/Partha11/payment_api_demo/wiki/#get-invoicesid)
+    - [POST /invoices](https://github.com/Partha11/payment_api_demo/wiki/#post-invoices)
+    - [POST /payments](https://github.com/Partha11/payment_api_demo/wiki/#post-payments)
 
 ## Base URL
 

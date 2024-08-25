@@ -19,3 +19,23 @@ The base URL for all API requests is:
 ```bash
 http://localhost:8000
 ```
+
+## Endpoints
+GET /
+
+Description:
+Returns a simple "Hello World" message.
+
+Request:
+
+```bash
+GET /
+```
+
+Response:
+
+```json
+{
+  "message": "Hello World"
+}
+```

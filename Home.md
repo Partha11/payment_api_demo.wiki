@@ -7,8 +7,7 @@ Table of Contents
 - [Endpoints](https://github.com/Partha11/payment_api_demo/wiki/_new#endpoints)
     - [GET /](https://github.com/Partha11/payment_api_demo/wiki/_new#get-)
     - [GET /invoices](https://github.com/Partha11/payment_api_demo/wiki/_new#get-invoices)
-    - [GET /invoices/{id}](https://github.com/Partha11/payment_api_demo/wiki/_new#get-invoicesid)
-    - [PUT /invoices](https://github.com/Partha11/payment_api_demo/wiki/_new#put-invoices)
+    - [GET /invoices/{id}](https://github.com/Partha11/payment_api_demo/wiki/_new#get-invoicesid)=
     - [POST /invoices](https://github.com/Partha11/payment_api_demo/wiki/_new#post-invoices)
     - [POST /payments](https://github.com/Partha11/payment_api_demo/wiki/_new#post-payments)
 
